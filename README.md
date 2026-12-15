@@ -82,3 +82,7 @@ Tanpa email : 0
 Semua kontak disimpan di `kontak.json` (format JSON, mudah dibaca dan
 dicadangkan). File ini sengaja tidak ikut masuk ke repo — lihat
 `.gitignore`.
+
+## Versi Android
+
+Pengelola Kontak juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pengelola-kontak/releases/latest), lalu pasang berkas `pengelola-kontak-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
